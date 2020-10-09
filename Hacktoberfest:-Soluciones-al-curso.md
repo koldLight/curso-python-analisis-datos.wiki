@@ -24,7 +24,10 @@ Como sugerencia de organización:
     * Arriba del todo, import de paths.py y de las librerías necesarias (pandas, numpy, ...). El fichero `paths.py` sirve para que la ruta de referencia sera la carpeta `notebooks/` y no `notebooks/soluciones/`.
     * Luego, cada uno de los ejercicios, copiando su enunciado.
 
-* Antes de comitear el notebook, es recomendable borrar todos los outputs (p.e. haciendo, en el menú del notebook, cell / all output / clear). Esto es para que no se metan en el control de versiones las salidas y tener un poco más de visibilidad sobre los cambios.
+* Antes de comitear el notebook, es recomendable hacer dos cosas:
+
+    * Comprobar que el notebook completo ejecuta bien de principio a fin sin errores. Lo puedes hacer en el menú del notebook, con kernel / restart and run all y viendo si se ejecuta sin error hasta el final.
+    * Borrar todos los outputs (p.e. haciendo, en el menú del notebook, cell / all output / clear). Esto es para que no se metan en el control de versiones las salidas y tener un poco más de visibilidad sobre los cambios.
 
 He dejado un mini-ejemplo con el notebook de 02_pandas, en `notebooks/soluciones/02_pandas.ipynb` donde resuelvo el primer ejercicio y dejo los enunciados de los siguientes.
 
