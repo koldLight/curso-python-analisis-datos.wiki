@@ -1,1 +1,1 @@
-Welcome to the curso-python-analisis-datos wiki!
+[Hacktoberfest: guía para participar en las soluciones](https://github.com/koldLight/curso-python-analisis-datos/wiki/Hacktoberfest:-Soluciones-al-curso)
